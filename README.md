@@ -3,7 +3,7 @@
 Code, results and LaTeX source of the preprint
 
 > Khoty Wolie (2026). *Within-Building Dependence, Target Leakage and Data Vintages in Building Energy Prediction
-> from Public Benchmarking Data. Evidence from Seattle, 2015 to 2025.* arXiv preprint (identifier added once announced).
+> from Public Benchmarking Data. Evidence from Seattle, 2015 to 2025.* Preprint deposited on Zenodo (DOI added once published).
 
 The study analyses Seattle's non-residential building energy benchmarking panel (15,621 building-years, 1,667
 buildings, 2015 to 2025) and two releases of the 2016 data. It shows that row-random evaluation strongly overstates
@@ -69,7 +69,7 @@ The author used generative AI assistance during this research, verified all resu
 
 ## License
 
-Code is released under the MIT License (see `LICENSE`). The paper is distributed on arXiv under CC BY 4.0.
+Code is released under the MIT License (see `LICENSE`). The paper is distributed on Zenodo under CC BY 4.0.
 
 ## Citation
 
